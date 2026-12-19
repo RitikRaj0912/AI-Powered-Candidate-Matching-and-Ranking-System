@@ -1,0 +1,11 @@
+numpy
+pandas
+tqdm
+python-docx
+faiss-cpu
+sentence-transformers
+scikit-learn
+matplotlib
+torch
+transformers
+huggingface-hub

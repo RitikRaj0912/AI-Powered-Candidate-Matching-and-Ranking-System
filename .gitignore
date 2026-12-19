@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore large model files
+models/*.npy
+models/*.faiss
+
+
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+models/ 
