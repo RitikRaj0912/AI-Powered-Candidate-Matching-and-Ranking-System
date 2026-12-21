@@ -269,8 +269,8 @@ The system generates:
 
 ## Author
 
-**Ritesh Yadav**
+**Ritik Raj**
 
-B.Tech Computer Science Engineering
+B.Tech Electronics and Communication Engineering
 
-AI | Machine Learning | Data Science
+AI | Machine Learning 
